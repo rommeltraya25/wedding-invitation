@@ -46,7 +46,7 @@ window.addEventListener("scroll", () => {
 ========================================================= */
 
 const weddingDate =
-    new Date("December 18, 2026 00:00:00").getTime();
+    new Date("January 18, 2026 00:00:00").getTime();
 
 
 function updateCountdown() {
